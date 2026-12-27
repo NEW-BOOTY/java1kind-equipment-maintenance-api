@@ -1,0 +1,43 @@
+{
+  "domain_id": "equipment_maintenance",
+  "version": "1.0.0",
+  "title": "Equipment Maintenance Scheduling API",
+  "business_purpose": "Schedule and track preventive and corrective maintenance for equipment assets. Enforce maintenance intervals, track technician assignments, and generate compliance certificates.",
+  "operations": [
+    "register_equipment",
+    "schedule_maintenance",
+    "start_maintenance",
+    "complete_maintenance",
+    "cancel_maintenance",
+    "get_equipment",
+    "list_equipment",
+    "list_maintenance_work",
+    "decommission_equipment",
+    "overdue_equipment"
+  ],
+  "entities": [
+    "Equipment",
+    "MaintenanceWork"
+  ],
+  "business_invariants": [
+    "maintenance_interval_days must be positive",
+    "completed work orders are immutable",
+    "decommissioned equipment cannot have new work orders scheduled",
+    "tenant isolation enforced on all operations"
+  ],
+  "acceptance_criteria": [
+    "Register equipment -> asset_id returned",
+    "Schedule maintenance -> work order created with status=scheduled",
+    "Start maintenance -> status=in_progress",
+    "Complete maintenance -> status=completed, immutable thereafter",
+    "Cancel scheduled work -> status=cancelled",
+    "Complete work then cancel -> WORK_ORDER_TERMINAL error",
+    "Tenant isolation enforced"
+  ],
+  "generation_method": "DETERMINISTIC_SPEC_COMPILER",
+  "compiler_version": "1.0.0",
+  "content_hash": "c2e8a7a735a85a74ce61f4ebc09a99f2f914e3b831ac3f0929710d9c716ffebd",
+  "generated_at": "2026-11-25T16:05:58.946088+00:00",
+  "uniqueness_classification": "FUNCTIONALLY_DISTINCT",
+  "copyright": "Copyright \u00a9 Devin B. Royal. All Rights Reserved."
+}

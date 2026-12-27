@@ -1,0 +1,9 @@
+{
+  "schema": "domain-intelligent-api-attestation-v2",
+  "domain_id": "equipment_maintenance",
+  "content_hash": "c2e8a7a735a85a74ce61f4ebc09a99f2f914e3b831ac3f0929710d9c716ffebd",
+  "generation_method": "DETERMINISTIC_SPEC_COMPILER",
+  "uniqueness_classification": "FUNCTIONALLY_DISTINCT",
+  "generated_at": "2026-11-25T16:05:58.948516+00:00",
+  "copyright": "Copyright \u00a9 Devin B. Royal. All Rights Reserved."
+}
